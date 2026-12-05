@@ -30,13 +30,8 @@
 
 - Framework: vite-react (environment constraint vs. implied vanilla); no extra UI/icon packages beyond lucide-react; `@/` path alias.
 - Combined "Technologies used across my academic projects" section (Angular, TypeScript, HTML, CSS, JavaScript, Java, SQL) — list unchanged; per-project technology implications not stated.
-- Course abbreviations replaced with full names in all three locales (user decision, superseding the earlier "keep abbreviations" rule):
-  - PP1 → Programming Principles 1 / Принципы программирования 1 / Бағдарламалау принциптері 1
-  - PP2 → Programming Principles 2 / Принципы программирования 2 / Бағдарламалау принциптері 2
-  - ADS → Algorithms and Data Structures / Алгоритмы и структуры данных / Алгоритмдер және деректер құрылымдары
-  - OOP → Object-Oriented Programming / Объектно-ориентированное программирование / Объектіге бағытталған бағдарламалау
-- Abbreviation footnote under the course list removed entirely (all locales, translation keys deleted); Huawei-based courses, Operating Systems, IT Infrastructure and Computer Networks left unchanged.
-- Technologies-section note ("Общий список по учебным проектам…") and its EN/KZ versions removed; heading and list unchanged. Note-specific CSS was shared with other sections, so shared classes retained.
+- Course names are fully spelled out in all three locales; Huawei-based courses, Operating Systems, IT Infrastructure and Computer Networks remain unchanged.
+- The completed-courses and technologies explanatory notes are removed; their shared styles remain because they are used elsewhere.
 - Projects: Hotel Booking (team, in progress, AI-assisted, contribution = frontend-backend integration + analytics) and Smart Campus Booking (individual, in progress, AI-assisted, exact TeleportHQ demo URL).
 - Only contact channel: GitHub `https://github.com/aayareina`; all other personal data (email, phone, address, birth date, student ID) excluded.
 - Competition names kept in original language across locales; only supplied years (2017, 2020) shown.

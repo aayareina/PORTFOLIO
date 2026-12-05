@@ -54,7 +54,6 @@ export interface Content {
     schoolLabel: string;
     school: string;
     coursesTitle: string;
-    coursesNote: string;
     courses: string[];
   };
   projects: {
@@ -67,7 +66,6 @@ export interface Content {
   };
   technologies: {
     title: string;
-    lead: string;
     items: string[];
   };
   achievements: {
@@ -136,12 +134,11 @@ const en: Content = {
     schoolLabel: 'Previous school',
     school: 'Atatürk Lyceum No. 4',
     coursesTitle: 'Coursework',
-    coursesNote: 'Abbreviations PP1, PP2, ADS and OOP are shown as course names and are not expanded.',
     courses: [
-      'PP1',
-      'PP2',
-      'ADS',
-      'OOP',
+      'Programming Principles 1',
+      'Programming Principles 2',
+      'Algorithms and Data Structures',
+      'Object-Oriented Programming',
       'Intelligent Cloud Technologies and Data Processing Based on Huawei Technologies',
       'Operating Systems Based on Huawei openEuler',
       'IT Infrastructure and Computer Networks',
@@ -174,7 +171,6 @@ const en: Content = {
   },
   technologies: {
     title: 'Technologies used across my academic projects',
-    lead: 'Combined list across project work — individual projects may not use every technology listed.',
     items: ['Angular', 'TypeScript', 'HTML', 'CSS', 'JavaScript', 'Java', 'SQL'],
   },
   achievements: {
@@ -268,13 +264,11 @@ const ru: Content = {
     schoolLabel: 'Предыдущее место учёбы',
     school: 'Лицей имени Ататюрка №4',
     coursesTitle: 'Пройденные курсы',
-    coursesNote:
-      'Сокращения PP1, PP2, ADS и OOP приведены как названия курсов и не расшифровываются.',
     courses: [
-      'PP1',
-      'PP2',
-      'ADS',
-      'OOP',
+      'Принципы программирования 1',
+      'Принципы программирования 2',
+      'Алгоритмы и структуры данных',
+      'Объектно-ориентированное программирование',
       'Интеллектуальные облачные технологии и обработка данных на базе технологий Huawei',
       'Операционные системы на базе Huawei openEuler',
       'ИТ-инфраструктура и компьютерные сети',
@@ -307,7 +301,6 @@ const ru: Content = {
   },
   technologies: {
     title: 'Технологии, использованные в моих учебных проектах',
-    lead: 'Общий список по учебным проектам — в отдельных проектах мог использоваться не каждый инструмент.',
     items: ['Angular', 'TypeScript', 'HTML', 'CSS', 'JavaScript', 'Java', 'SQL'],
   },
   achievements: {
@@ -401,13 +394,11 @@ const kz: Content = {
     schoolLabel: 'Алдыңғы оқу орны',
     school: 'Ататүрік атындағы №4 лицей',
     coursesTitle: 'Оқыған пәндер',
-    coursesNote:
-      'PP1, PP2, ADS және OOP қысқартулары пән атаулары ретінде көрсетілген және ашылмайды.',
     courses: [
-      'PP1',
-      'PP2',
-      'ADS',
-      'OOP',
+      'Бағдарламалау принциптері 1',
+      'Бағдарламалау принциптері 2',
+      'Алгоритмдер және деректер құрылымдары',
+      'Объектіге бағытталған бағдарламалау',
       'Huawei технологиялары негізінде зияткерлік бұлттық технологиялар және деректерді өңдеу',
       'Huawei openEuler негізіндегі операциялық жүйелер',
       'АТ-инфрақұрылымы және компьютерлік желілер',
@@ -440,7 +431,6 @@ const kz: Content = {
   },
   technologies: {
     title: 'Оқу жобаларымда қолданылған технологиялар',
-    lead: 'Оқу жұмыстары бойынша жалпы тізім — жеке жобаларда аталған технологиялардың барлығы қолданылмауы мүмкін.',
     items: ['Angular', 'TypeScript', 'HTML', 'CSS', 'JavaScript', 'Java', 'SQL'],
   },
   achievements: {

@@ -83,7 +83,6 @@ export function About() {
                 <li key={course}>{course}</li>
               ))}
             </ul>
-            <p className="fact-note">{t.about.coursesNote}</p>
           </div>
         </aside>
       </div>
@@ -97,7 +96,6 @@ export function Technologies() {
     <section id="technologies" className="section section-tight" aria-labelledby="tech-title">
       <div className="tech-band">
         <h2 id="tech-title" className="section-title">{t.technologies.title}</h2>
-        <p className="section-lead">{t.technologies.lead}</p>
         <ul className="tech-list">
           {t.technologies.items.map((item) => (
             <li key={item} className="tech-item">{item}</li>
