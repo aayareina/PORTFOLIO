@@ -89,6 +89,11 @@ export interface Content {
     github: string;
     availabilityNote: string;
   };
+  privacy: {
+    title: string;
+    linkLabel: string;
+    body: string;
+  };
   footer: string;
 }
 
@@ -213,6 +218,12 @@ const en: Content = {
     github: 'github.com/aayareina',
     availabilityNote:
       'Personal email, phone number and other private information are not published on this page.',
+  },
+  privacy: {
+    title: 'Privacy',
+    linkLabel: 'Privacy',
+    body:
+      'This website is a personal student portfolio. It does not collect personal data about visitors and does not use accounts. It does not publish my phone number, home address, grades or documents. The selected language is stored only in your browser. External links lead to third-party sites with their own policies. The page loads fonts from Google Fonts, and the free hosting provider may process technical logs. To contact me, use the link in the Contact section.',
   },
   footer:
     'Akylbek Ayanat Torekhankyzy — personal portfolio. Built as a student project.',
@@ -341,6 +352,12 @@ const ru: Content = {
     availabilityNote:
       'Личная почта, номер телефона и другие личные данные на этой странице не публикуются.',
   },
+  privacy: {
+    title: 'Конфиденциальность',
+    linkLabel: 'Конфиденциальность',
+    body:
+      'Этот сайт — личное студенческое портфолио. Он не собирает персональные данные посетителей и не использует аккаунты. Я не публикую номер телефона, домашний адрес, оценки и документы. Выбранный язык сохраняется только в вашем браузере. Внешние ссылки ведут на сторонние сайты со своими правилами. Страница загружает шрифты Google Fonts, а бесплатный хостинг-провайдер может обрабатывать технические журналы. Для связи используйте ссылку в разделе «Контакты».',
+  },
   footer:
     'Акылбек Аянат Тореханкызы — личное портфолио. Создано как учебный проект.',
 };
@@ -468,6 +485,12 @@ const kz: Content = {
     github: 'github.com/aayareina',
     availabilityNote:
       'Жеке электрондық пошта, телефон нөмірі және басқа да жеке деректер бұл бетте жарияланбайды.',
+  },
+  privacy: {
+    title: 'Құпиялылық',
+    linkLabel: 'Құпиялылық',
+    body:
+      'Бұл сайт — студенттің жеке портфолиосы. Ол келушілердің жеке деректерін жинамайды және аккаунттарды пайдаланбайды. Мен телефон нөмірімді, үй мекенжайымды, бағаларымды және құжаттарымды жарияламаймын. Таңдалған тіл тек сіздің браузеріңізде сақталады. Сыртқы сілтемелер өз ережелері бар үшінші тарап сайттарына апарады. Бет Google Fonts қаріптерін жүктейді, ал тегін хостинг провайдері техникалық журналдарды өңдеуі мүмкін. Байланысу үшін «Байланыс» бөліміндегі сілтемені пайдаланыңыз.',
   },
   footer:
     'Ақылбек Аянат Төреханқызы — жеке портфолио. Оқу жобасы ретінде жасалған.',

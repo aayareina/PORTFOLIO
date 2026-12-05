@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { I18nProvider, useI18n } from '@/i18n';
 import Header from '@/components/Header';
-import { Home, About, Technologies, Contact } from '@/components/Sections';
+import { Home, About, Technologies, Contact, Privacy } from '@/components/Sections';
 import { Projects, Achievements, Goals } from '@/components/Projects';
 import type { SectionKey } from '@/content';
 
@@ -40,9 +40,13 @@ function Portfolio() {
         <Achievements />
         <Goals />
         <Contact />
+        <Privacy />
       </main>
       <footer className="site-footer">
-        <p>{t.footer}</p>
+        <p>
+          {t.footer}{' '}
+          <a className="nav-link" href="#privacy">{t.privacy.linkLabel}</a>
+        </p>
       </footer>
     </div>
   );

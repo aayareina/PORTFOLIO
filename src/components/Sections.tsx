@@ -130,3 +130,13 @@ export function Contact() {
     </section>
   );
 }
+
+export function Privacy() {
+  const { t } = useI18n();
+  return (
+    <section id="privacy" className="section section-tight" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" className="section-title">{t.privacy.title}</h2>
+      <p className="section-lead privacy-text">{t.privacy.body}</p>
+    </section>
+  );
+}
