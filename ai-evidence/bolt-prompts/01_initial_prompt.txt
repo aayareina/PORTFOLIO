@@ -1,0 +1,147 @@
+Purpose: Build the first responsive, functional prototype of the approved personal portfolio website.
+Important: This is the first implementation prompt. Build only the portfolio website, not the Hotel Booking or Smart Campus projects themselves.
+
+You are implementing a student's Software Engineering TSIS #01 personal portfolio. Follow every requirement below. Do not invent personal facts, dates, awards, skills, project features, project completion, team size or technologies per individual project. If a detail is missing, omit it or leave a clearly marked TODO in the code comments; do not display TODO text to visitors.
+1. Approved project direction
+- One-page portfolio with sections: Home, About, Projects, Achievements, Goals & Interests, Contact.
+- Visual style: Editorial Minimalism — refined typography, clear hierarchy, generous whitespace, asymmetrical but readable composition, neutral base palette with one restrained accent.
+- English is the default language.
+- Provide complete language switching among English, Russian and Kazakh (EN / RU / KZ).
+- Language switcher must be available from the main navigation and preserve the visitor's current page position/section when changing language.
+- Responsive design for mobile, tablet and desktop.
+- Do not use personal photos.
+- Do not create or use a CGI character/avatar.
+- Do not include Japan or Kyoto.
+- Include music, piano, drawing and video games as interests.
+- Respect prefers-reduced-motion; animations must be subtle and non-essential.
+2. Technical implementation constraints
+- Use a maintainable, lightweight implementation compatible with static hosting on InfinityFree.
+- Prefer semantic HTML5, CSS and vanilla JavaScript. If the current Bolt project environment requires a framework, keep the output buildable as static files and document the build command and deployment output directory. Do not introduce a backend, database, login or paid service.
+- No authentication, forms requiring a backend, API keys, analytics trackers or external services that need credentials.
+- Separate localized content data from presentation as much as practical (for example, a content object/module keyed by en, ru, kz).
+- Use UTF-8. Set the document language correctly and update the <html lang> value when the language changes.
+- Use semantic landmarks, accessible names, keyboard navigation, visible focus states, sufficient color contrast and logical heading order.
+- All links must have meaningful labels. External links should use safe attributes where appropriate.
+- Do not use copyrighted images or assets without permission. Prefer CSS shapes, subtle lines, abstract geometry or original SVG icons. Avoid stock-photo dependence.
+- Keep code readable and maintainable. Add a README with local run/build instructions and a concise AGENTS.md (or equivalent project instructions) explaining structure, conventions and acceptance criteria.
+3. Exact approved content
+Use the following facts and wording as the source of truth. You may adjust sentence flow for layout, but do not change the factual meaning.
+Identity
+Display name: Akylbek Ayanat Torekhankyzy
+
+Education:
+- Kazakhstan-British Technical University (KBTU)
+- Information Systems
+- 3rd-year student
+- Previous school: Atatürk Lyceum No. 4
+About / Intro — English default
+“I am a third-year Information Systems student at Kazakhstan-British Technical University (KBTU), interested in technology, software development and creative problem-solving.”
+
+“I am interested in the game industry and aspire to become a game designer.”
+Coursework
+Show these course names without expanding the abbreviations PP1, PP2, ADS and OOP:
+- PP1
+- PP2
+- ADS
+- OOP
+- Intelligent Cloud Technologies and Data Processing Based on Huawei Technologies
+- Operating Systems Based on Huawei openEuler
+- IT Infrastructure and Computer Networks
+Do not add grades, certificates or course completion dates.
+Projects
+Hotel Booking System
+- Team project.
+- Status: In progress.
+- Developed with AI assistance.
+- Student's contribution: “Frontend-backend integration and analytics.”
+- Do not claim the student built the whole system.
+- Do not invent features or technology mapping for this project.
+Smart Campus Booking System
+- Individual project.
+- Status: In progress.
+- Developed with AI assistance.
+- Demo URL: https://different-incomplete-monkey-zwrjzi.teleporthq.app
+- Label the link “View Demo”.
+- Do not invent features or claim it is complete.
+Combined technology list
+The student confirmed using these technologies across the academic project work:
+Angular, TypeScript, HTML, CSS, JavaScript, Java and SQL.
+
+You may show a separate “Technologies” section titled “Technologies used across my academic projects”. Do not imply every technology was used in each project individually.
+Achievements — music and piano
+1. International music competition “Менің қалама 1000 жыл” — 2nd place, Piano nomination. Supported by P. Tchaikovsky Almaty Music College and the “Жандану әлемі” Foundation. Year not supplied.
+2. Regional Competition of Young Musicians (Department for Development of Human Potential of Turkistan Region) — 2nd place, piano class (2020). This event is regional, not international.
+3. International Pianists’ Competition dedicated to Aida Isakova — Diploma for 3rd place. Year not supplied.
+4. International online competition “Поклонимся великим тем годам” — Diploma Recipient of I Degree, Instrumental Genre — Piano (2017). Do not change this award to “1st place”.
+Interests and goals
+“My interests include music, playing the piano, drawing and video games.”
+“I am interested in the game industry and aspire to become a game designer.”
+Contact
+GitHub profile: https://github.com/aayareina
+
+Do not display personal email, phone number, home address, birth date, student ID or other private information.
+4. Multilingual content
+Create equivalent, complete content for English, Russian and Kazakh. Use the following translations as the baseline; do not leave sections untranslated.
+
+Russian
+- Intro: “Я учусь на третьем курсе Казахстанско-Британского технического университета (КБТУ) по специальности «Информационные системы». Интересуюсь технологиями, разработкой программного обеспечения и творческим решением задач.”
+- Goal: “Меня интересует игровая индустрия, и в будущем я хочу стать геймдизайнером.”
+- Education: “Казахстанско-Британский технический университет (КБТУ) — «Информационные системы», 3 курс”; “Лицей имени Ататюрка №4”.
+- Hotel Booking role: “Интеграция frontend и backend, аналитика.”
+- Interests: “Музыка, игра на пианино, рисование и видеоигры.”
+- «Менің қалама 1000 жыл» — II место, номинация «Фортепиано». При поддержке Алматинского музыкального колледжа имени П. Чайковского и фонда «Жандану әлемі».
+- Областной конкурс молодых музыкантов (Управление по развитию человеческого потенциала Туркестанской области) — II место, класс фортепиано (2020).
+- Международный конкурс пианистов, посвящённый Аиде Исаковой — диплом за III место.
+- Международный интернет-конкурс «Поклонимся великим тем годам» — дипломант I степени, номинация «Инструментальный жанр — фортепиано» (2017).
+Kazakh
+- Intro: “Мен Қазақстан-Британ техникалық университетінде (ҚБТУ) «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Технологияларға, бағдарламалық жасақтама әзірлеуге және шығармашылық жолмен мәселелерді шешуге қызығамын.”
+- Goal: “Мен ойын индустриясына қызығамын және болашақта гейм-дизайнер болуды мақсат етемін.”
+- Education: “Қазақстан-Британ техникалық университеті (ҚБТУ) — «Ақпараттық жүйелер», 3-курс”; “Ататүрік атындағы №4 лицей”.
+- Hotel Booking role: “Frontend пен backend интеграциясы және аналитика.”
+- Interests: “Музыка, фортепианода ойнау, сурет салу және бейнеойындар.”
+- «Менің қалама 1000 жыл» халықаралық музыкалық байқауы — «Фортепиано» номинациясы бойынша II орын. П. Чайковский атындағы Алматы музыкалық колледжі мен «Жандану әлемі» қорының қолдауымен.
+- Жас музыканттардың облыстық байқауы (Түркістан облысының Адам әлеуетін дамыту басқармасы) — фортепиано сыныбы бойынша II орын (2020).
+- Аида Исаковаға арналған пианисттердің халықаралық байқауы — III орын дипломы.
+- «Поклонимся великим тем годам» халықаралық интернет-байқауы — «Аспаптық жанр — фортепиано» номинациясы бойынша I дәрежелі дипломант (2017).
+For competition names, preserve the original title in its original language where useful. The award “Diploma Recipient of I Degree” must remain distinct from “1st place” in all languages.
+5. Required interface behavior
+- Smooth but restrained in-page navigation; do not hijack browser behavior.
+- Responsive mobile navigation with accessible open/close control.
+- Language switching updates every visible text string, document title if practical, and <html lang>.
+- Current language should be visually and programmatically indicated.
+- Project links open correctly; GitHub profile and Smart Campus demo are external links.
+- No dead buttons, fake forms, placeholder links (#) or controls that appear interactive but do nothing.
+- If a section has no further detail, do not add a “Read more” button.
+6. Visual guidance
+- Create a distinctive hero with typography and abstract graphic composition, not a portrait.
+- Use a clear editorial grid and varied section layouts while preserving readability.
+- Use restrained accent color, strong typographic hierarchy and consistent spacing.
+- Project cards should visibly show “Team / Individual” and “In progress”.
+- Achievements should be presented as a readable timeline or structured list, not exaggerated trophy graphics.
+- Use lightweight original decorative elements; no external image dependency is necessary.
+- Mobile layout must avoid horizontal overflow and keep controls comfortably tappable.
+7. First prototype acceptance criteria
+Before finishing, check the prototype against this list and report honestly:
+1. All six sections exist and navigation links work.
+2. English loads by default.
+3. Switching to Russian updates all content.
+4. Switching to Kazakh updates all content.
+5. Switching languages preserves the current section/scroll position as far as practical.
+6. The HTML language attribute changes with the selected language.
+7. Layout works at 360px, 768px and 1280px widths without horizontal overflow.
+8. Keyboard users can reach all navigation and language controls.
+9. Focus states are visible.
+10. Reduced-motion preference is respected.
+11. No personal photos or CGI character appear.
+12. No unverified facts or invented project features appear.
+13. GitHub and Smart Campus demo links use the exact supplied URLs.
+14. README and AGENTS.md (or equivalent) are included.
+15. Build/run instructions are documented and static deployment compatibility is explained.
+Do not claim these checks passed unless you actually run them. At the end, provide:
+- a concise file/project structure summary;
+- how to run and build the project;
+- what requirements are implemented;
+- any checks actually performed and their results;
+- unresolved limitations or content that still needs verification;
+- any deviations from this prompt and why.
+Build the first prototype now. Do not deploy it.

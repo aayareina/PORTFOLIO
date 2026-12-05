@@ -1,0 +1,92 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red247\green243\blue247;\red23\green23\blue25;}
+{\*\expandedcolortbl;;\cssrgb\c97647\c96471\c97647;\cssrgb\c11765\c11765\c12941;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid1\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid201\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid401\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid5}
+{\list\listtemplateid6\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid501\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid6}
+{\list\listtemplateid7\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid601\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid7}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}{\listoverride\listid7\listoverridecount0\ls7}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa279\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+TASK: Fix the first page (Home). Change ONLY the items below. Do not touch other sections, routing, translations of other sections, the language switcher or the color palette.\
+CONTEXT\
+On the Home page there is a large letter "A" displayed on the right side inside a decorative frame. Earlier I asked for a small round profile avatar in the header, which was a misunderstanding. Please undo that.\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	1	}\expnd0\expndtw0\kerning0
+REVERT THE HEADER AVATAR Remove the small circular avatar/monogram from the top header. Keep the owner's name and the translated "Portfolio" label (EN "Portfolio", RU "\uc0\u1055 \u1086 \u1088 \u1090 \u1092 \u1086 \u1083 \u1080 \u1086 ", KK "\u1055 \u1086 \u1088 \u1090 \u1092 \u1086 \u1083 \u1080 \u1086 ") exactly as they are, aligned to the left, with no empty gap where the circle was. Delete the unused ProfileAvatar component and any unused styles/imports it created.\cb1 \
+\ls1\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	2	}\expnd0\expndtw0\kerning0
+REPLACE THE BIG LETTER "A" WITH MY PHOTO In the hero on the right side, replace the large letter "A" with my photo located at /images/profile.jpg.\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls2\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Keep the SAME frame/container shape, size, position, border, shadow and entrance animation that the letter currently has. Do not redesign the frame.\cb1 \
+\ls2\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+The photo fills the frame: object-fit: cover; object-position: center top so the face is never cropped.\cb1 \
+\ls2\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Add width and height attributes, loading="eager" and decoding="async" (above the fold).\cb1 \
+\ls2\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Translated alt text: EN: "Portrait photo of the site owner" RU: "\uc0\u1055 \u1086 \u1088 \u1090 \u1088 \u1077 \u1090 \u1085 \u1086 \u1077  \u1092 \u1086 \u1090 \u1086  \u1074 \u1083 \u1072 \u1076 \u1077 \u1083 \u1100 \u1094 \u1072  \u1089 \u1072 \u1081 \u1090 \u1072 " KK: "\u1057 \u1072 \u1081 \u1090  \u1080 \u1077 \u1089 \u1110 \u1085 \u1110 \u1187  \u1087 \u1086 \u1088 \u1090 \u1088 \u1077 \u1090 \u1090 \u1110 \u1082  \u1092 \u1086 \u1090 \u1086 \u1089 \u1099 " Put these strings in the existing translation files.\cb1 \
+\ls2\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+If the image fails to load, show a plain frame with a soft violet tint (var(--color-accent-tint)) and no broken-image icon (onError handler).\cb1 \
+\ls2\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Responsive: at 375px the photo must be fully visible, not overflow, not overlap the text, and keep its aspect ratio. Check 375px, 768px and 1440px.\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls3\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	3	}\expnd0\expndtw0\kerning0
+IF THE PREVIEW IS BLANK If the page currently renders blank, find the runtime error, fix it first and tell me the cause in one sentence. DO NOT\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls4\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Do not use a stock photo or a generated placeholder instead of my file.\cb1 \
+\ls4\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Do not add dependencies or embed the image as base64.\cb1 \
+\ls4\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Do not add any other personal information. ACCEPTANCE CRITERIA\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls5\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	1	}\expnd0\expndtw0\kerning0
+The header has no circular avatar; name and "Portfolio" label remain in all three languages.\cb1 \
+\ls5\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	2	}\expnd0\expndtw0\kerning0
+The hero shows my photo in place of the letter "A", in the same frame.\cb1 \
+\ls5\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	3	}\expnd0\expndtw0\kerning0
+Renaming the file temporarily shows the tinted fallback, not a broken icon.\cb1 \
+\ls5\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	4	}\expnd0\expndtw0\kerning0
+No layout shift, no console errors.\cb1 \
+\ls5\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	5	}\expnd0\expndtw0\kerning0
+List the files you changed at the end.\
+\pard\pardeftab720\sa279\partightenfactor0
+\cf2 TASK: Text-only fixes in the "Completed courses" section and the "Technologies used in my study projects" section. Change ONLY the strings listed below. Do not touch layout, styles, colors, other sections, routing or the language switcher.\
+PART 1 \'97 COMPLETED COURSES: use full names instead of abbreviations\
+Replace the abbreviated course titles with full names in all three languages. Edit the translation/data files, not the components.\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls6\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+PP1 \uc0\u8594  EN: "Programming Principles 1" RU: "\u1055 \u1088 \u1080 \u1085 \u1094 \u1080 \u1087 \u1099  \u1087 \u1088 \u1086 \u1075 \u1088 \u1072 \u1084 \u1084 \u1080 \u1088 \u1086 \u1074 \u1072 \u1085 \u1080 \u1103  1" KK: "\u1041 \u1072 \u1171 \u1076 \u1072 \u1088 \u1083 \u1072 \u1084 \u1072 \u1083 \u1072 \u1091  \u1087 \u1088 \u1080 \u1085 \u1094 \u1080 \u1087 \u1090 \u1077 \u1088 \u1110  1"\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+PP2 \uc0\u8594  EN: "Programming Principles 2" RU: "\u1055 \u1088 \u1080 \u1085 \u1094 \u1080 \u1087 \u1099  \u1087 \u1088 \u1086 \u1075 \u1088 \u1072 \u1084 \u1084 \u1080 \u1088 \u1086 \u1074 \u1072 \u1085 \u1080 \u1103  2" KK: "\u1041 \u1072 \u1171 \u1076 \u1072 \u1088 \u1083 \u1072 \u1084 \u1072 \u1083 \u1072 \u1091  \u1087 \u1088 \u1080 \u1085 \u1094 \u1080 \u1087 \u1090 \u1077 \u1088 \u1110  2"\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+ADS \uc0\u8594  EN: "Algorithms and Data Structures" RU: "\u1040 \u1083 \u1075 \u1086 \u1088 \u1080 \u1090 \u1084 \u1099  \u1080  \u1089 \u1090 \u1088 \u1091 \u1082 \u1090 \u1091 \u1088 \u1099  \u1076 \u1072 \u1085 \u1085 \u1099 \u1093 " KK: "\u1040 \u1083 \u1075 \u1086 \u1088 \u1080 \u1090 \u1084 \u1076 \u1077 \u1088  \u1078 \u1241 \u1085 \u1077  \u1076 \u1077 \u1088 \u1077 \u1082 \u1090 \u1077 \u1088  \u1179 \u1201 \u1088 \u1099 \u1083 \u1099 \u1084 \u1076 \u1072 \u1088 \u1099 "\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+OOP \uc0\u8594  EN: "Object-Oriented Programming" RU: "\u1054 \u1073 \u1098 \u1077 \u1082 \u1090 \u1085 \u1086 -\u1086 \u1088 \u1080 \u1077 \u1085 \u1090 \u1080 \u1088 \u1086 \u1074 \u1072 \u1085 \u1085 \u1086 \u1077  \u1087 \u1088 \u1086 \u1075 \u1088 \u1072 \u1084 \u1084 \u1080 \u1088 \u1086 \u1074 \u1072 \u1085 \u1080 \u1077 " KK: "\u1054 \u1073 \u1098 \u1077 \u1082 \u1090 \u1110 \u1075 \u1077  \u1073 \u1072 \u1171 \u1099 \u1090 \u1090 \u1072 \u1083 \u1171 \u1072 \u1085  \u1073 \u1072 \u1171 \u1076 \u1072 \u1088 \u1083 \u1072 \u1084 \u1072 \u1083 \u1072 \u1091 " Leave all other course names (the Huawei-based courses, Operating Systems, IT Infrastructure and Computer Networks) unchanged. Make sure the full names fit on 375px screens: allow text wrapping, no truncation with "...", no horizontal overflow. Then REMOVE the footnote under the course list entirely (in all three languages), i.e. the sentence that says the abbreviations PP1, PP2, ADS and OOP are given as course names and are not expanded. Delete the translation keys for it too, and delete any CSS that was only used for that footnote. PART 2 \'97 TECHNOLOGIES SECTION Remove the small note under the heading "Technologies used in my study projects" (in all three languages): "\u1054 \u1073 \u1097 \u1080 \u1081  \u1089 \u1087 \u1080 \u1089 \u1086 \u1082  \u1087 \u1086  \u1091 \u1095 \u1077 \u1073 \u1085 \u1099 \u1084  \u1087 \u1088 \u1086 \u1077 \u1082 \u1090 \u1072 \u1084  \'97 \u1074  \u1086 \u1090 \u1076 \u1077 \u1083 \u1100 \u1085 \u1099 \u1093  \u1087 \u1088 \u1086 \u1077 \u1082 \u1090 \u1072 \u1093  \u1084 \u1086 \u1075  \u1080 \u1089 \u1087 \u1086 \u1083 \u1100 \u1079 \u1086 \u1074 \u1072 \u1090 \u1100 \u1089 \u1103  \u1085 \u1077  \u1082 \u1072 \u1078 \u1076 \u1099 \u1081  \u1080 \u1085 \u1089 \u1090 \u1088 \u1091 \u1084 \u1077 \u1085 \u1090 ." and its English and Kazakh versions. Delete the translation keys and any CSS used only for that note. Keep the heading and the technology list unchanged. Do not add or remove any technology. CHECKS BEFORE YOU FINISH\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Search the whole project (source, translation files, meta tags, alt texts) for "PP1", "PP2", "ADS", "OOP", "\uc0\u1085 \u1077  \u1088 \u1072 \u1089 \u1096 \u1080 \u1092 \u1088 \u1086 \u1074 \u1099 \u1074 \u1072 \u1102 \u1090 \u1089 \u1103 ", "\u1054 \u1073 \u1097 \u1080 \u1081  \u1089 \u1087 \u1080 \u1089 \u1086 \u1082 " and equivalents; none may remain, apart from library names inside code that are unrelated.\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+No empty gaps or orphaned margins where the notes were.\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Switch RU / KK / EN: all four course names are fully spelled out in each language.\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+No console errors, no new dependencies.\cb1 \
+\ls6\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+List the files you changed at the end. ACCEPTANCE CRITERIA\cb1 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls7\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	1	}\expnd0\expndtw0\kerning0
+Four course titles shown in full in RU, KK, EN.\cb1 \
+\ls7\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	2	}\expnd0\expndtw0\kerning0
+Abbreviation footnote is gone.\cb1 \
+\ls7\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	3	}\expnd0\expndtw0\kerning0
+Technologies note is gone.\cb1 \
+\ls7\ilvl0\cb3 \kerning1\expnd0\expndtw0 {\listtext	4	}\expnd0\expndtw0\kerning0
+Nothing else changed.\
+}
